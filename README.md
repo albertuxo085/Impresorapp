@@ -99,7 +99,7 @@ To uninstall, use *Windows Settings → Apps*. Your designs and preferences are 
 
 ### Digital signature
 
-The application and the installer are **digitally signed by Azor Ambiental Holdco S.L.U.**, with a timestamp. It is an internal company certificate: on computers with the Azor certificate installed, Windows shows a verified publisher. On other computers you may see an unknown publisher or SmartScreen warning.
+The application and the installer are digitally signed with a timestamp. Depending on your computer, Windows may show an unknown publisher or SmartScreen warning.
 
 ### Updates
 

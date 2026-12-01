@@ -11,9 +11,9 @@
 ## Versión 1.0: versión definitiva
 
 - **Imprimir directo**: el botón Imprimir envía la etiqueta a la impresora elegida (1 copia) sin ventanas intermedias. Al lado, **Vista previa y opciones** abre la vista previa, la impresora, las copias y las preferencias (también Ctrl+Mayús+P).
-- **Catálogo de etiquetas para Azor Ambiental**: 48 plantillas en 9 categorías (residuos peligrosos, reciclaje, seguridad, almacén, muestras, inventario, mantenimiento, contenedores y oficina), con buscador. Se abre desde Archivo, la barra superior y la ventana Nueva etiqueta. Los códigos LER y pictogramas son orientativos: revísalos con el responsable de medio ambiente.
+- **Catálogo de etiquetas**: 48 plantillas en 9 categorías (residuos peligrosos, reciclaje, seguridad, almacén, muestras, inventario, mantenimiento, contenedores y oficina), con buscador. Se abre desde Archivo, la barra superior y la ventana Nueva etiqueta. Los códigos LER y pictogramas son orientativos.
 - **Aviso del elemento que queda fuera**: al imprimir se indica qué elemento se sale de la etiqueta y se selecciona.
-- Programa e instalador **firmados digitalmente por Azor Ambiental Holdco S.L.U.** (certificado interno), en sus dos variantes: Impresorapp e Impresorapp Sencilla.
+- Programa e instalador **firmados digitalmente**, en sus dos variantes: Impresorapp e Impresorapp Sencilla.
 
 ## Nuevo en 0.26: recorte físico del diseño
 
